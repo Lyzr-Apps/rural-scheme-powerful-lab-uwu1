@@ -1,0 +1,12 @@
+{
+  "agent_name": "Scheme Discovery Agent",
+  "agent_id": "69a290fbc36765d79726f191",
+  "agent_type": "text",
+  "accessor": "text",
+  "has_module_outputs": false,
+  "sample_response": {
+    "response": "JSON string with scheme data",
+    "summary": "Brief summary"
+  },
+  "notes": "Agent returns text responses. Parse the response field as JSON for structured scheme data. Access via result.response.result.response for the main content."
+}

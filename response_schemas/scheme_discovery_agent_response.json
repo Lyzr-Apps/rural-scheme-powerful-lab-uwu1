@@ -1,0 +1,16 @@
+{
+  "agent_name": "Scheme Discovery Agent",
+  "agent_id": "69a290fbc36765d79726f191",
+  "description": "Receives user filter inputs (age, gender, state, category), searches publicly available government scheme information, returns matching schemes with summaries, and answers detailed follow-up questions about eligibility, benefits, documents required, and application process.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "response": "The agent's complete response with scheme information in JSON format",
+    "summary": "A brief summary of the response"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query (Age, Gender, State, Category)",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "scheme_discovery_agent",
+      "type": "Agent",
+      "label": "Scheme Discovery Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Matching Schemes / Details",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "scheme_discovery_agent"
+    },
+    {
+      "source": "scheme_discovery_agent",
+      "target": "output_node"
+    }
+  ]
+}
